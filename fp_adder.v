@@ -1,3 +1,4 @@
+`timescale 1ns / 1ps
 module fp_adder_subtractor(
     input  [31:0] a,
     input  [31:0] b,
